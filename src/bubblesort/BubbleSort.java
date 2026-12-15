@@ -4,7 +4,7 @@ package bubblesort;
  * Ordena arrays de enteros con el algoritmo Bubble Sort y muestra
  * por pantalla cada intercambio que se realiza.
  *
- * @author Tu Nombre Apellido
+ * @author Vcitor hugo Peixoto
  * @version 1.0
  */
 public class BubbleSort {
@@ -15,6 +15,16 @@ public class BubbleSort {
      *
      * @param a array de enteros que se ordena (se modifica)
      */
+    public static void bubbleSortDesc(int[] a) {
+        int n = a.length - 1;
+        for (int i = 0; i < n; i++) {
+            for (int j = 1; j <= (n - i); j++) {
+                if (a[j - 1] < a[j]) {
+                    swap(a, j - 1, j);
+                }
+            }
+        }
+    }
     public static void bubbleSort(int[] a) {
         int n = a.length - 1;
         for (int i = 0; i < n; i++) {
@@ -64,5 +74,10 @@ public class BubbleSort {
         bubbleSort(array);
         System.out.print("Final Output Bubble Sort: ");
         print(array);
+
+        bubbleSortDesc(array);
+        System.out.print("Final Output Bubble Sort Desc: ");
+        print(array);
     }
 }
+
