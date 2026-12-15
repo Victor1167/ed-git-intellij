@@ -9,11 +9,11 @@ package bubblesort;
  */
 public class BubbleSort {
 
-    /**
-     * Ordena el array de menor a mayor comparando pares de elementos
-     * adyacentes e intercambiándolos si están desordenados.
-     *
-     * @param a array de enteros que se ordena (se modifica)
+    /*
+      Ordena el array de menor a mayor comparando pares de elementos
+      adyacentes e intercambiándolos si están desordenados.
+
+      @param a array de enteros que se ordena (se modifica)
      */
 
     /**
@@ -62,8 +62,8 @@ public class BubbleSort {
      * @param a array que se muestra
      */
     private static void print(int[] a) {
-        for (int i = 0; i < a.length; i++) {
-            System.out.print(a[i] + " ");
+        for (int j : a) {
+            System.out.print(j + " ");
         }
         System.out.println();
     }
